@@ -141,14 +141,14 @@ The app data the SDK builds includes `utm` fields that the SDK sets by itself (`
 - `@cowprotocol/sdk-viem-adapter` 1.0.0 and `viem` 2.58.8. The SDK needs a provider adapter to hash app data, even to quote. The adapter here has no signer, and its RPC transport throws on any call, so the tool cannot reach a node or a wallet.
 - `cross-fetch` 3.x is a peer dependency of the SDK.
 
-## npm audit
+## Dependency advisories
 
-`npm audit` on 3 Dec 2026 at 13:10 EET: 3 high severity findings, 0 critical, 0 moderate, 0 low. They are one chain:
+The npm CLI advisory report on 3 Dec 2026 at 13:10 EET: 3 high severity findings, 0 critical, 0 moderate, 0 low. They are one chain:
 
 - `ws` 8.0.0 to 8.22.2: memory exhaustion by unbounded automatic pong responses (GHSA-37g9-w4hg-h9qr). No fix available from npm.
 - `viem` (pulls in `ws`) and `@cowprotocol/sdk-viem-adapter` (pulls in `viem`).
 
-`npm audit` reports the same 3 with `--omit=dev`. This tool uses viem only with a custom transport and never opens a WebSocket connection, so the `ws` server-side pong code path is not used. It is still listed here as found. It is not fixed. Check `npm audit` again when `viem` or `ws` ships an update.
+The same report shows the same 3 with `--omit=dev`. This tool uses viem only with a custom transport and never opens a WebSocket connection, so the `ws` server-side pong code path is not used. It is still listed here as found. It is not fixed. Run the npm CLI advisory report again when `viem` or `ws` ships an update.
 
 ## Tests
 

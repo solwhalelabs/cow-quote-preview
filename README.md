@@ -100,7 +100,7 @@ CI (`.github/workflows/ci.yml`) runs typecheck, build and tests on the current N
 - **Slippage.** Slippage is the value you give (default 50 bps). The tool does not use the SDK's automatic slippage suggestion.
 - **Other order types.** Only a simple market order is previewed. No limit orders, partial fills, partner fees, cross-chain bridging or Solana.
 - **Other chains.** Only the five chains above. The SDK lists more.
-- **Dependency audit.** `npm audit` reports 3 high findings, all one chain from `ws` through `viem`. See NOTES.md.
+- **Dependency advisories.** The npm CLI advisory report shows 3 high findings, all one chain from `ws` through `viem`. See NOTES.md.
 - **No review by CoW DAO.** The output is what the SDK computes from the API response. It has not been compared with CoW Swap's own screens.
 
 ## Credit
