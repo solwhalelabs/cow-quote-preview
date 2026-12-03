@@ -1,0 +1,60 @@
+{
+  "argv": [
+    "--chain",
+    "sepolia",
+    "--sell",
+    "wrapped",
+    "--buy",
+    "0x0625aFB445C3B6B7B929342A04A22599fd5dBB59",
+    "--buy-decimals",
+    "18",
+    "--amount",
+    "0.01"
+  ],
+  "request": {
+    "url": "https://api.cow.fi/sepolia/api/v1/quote",
+    "method": "POST",
+    "body": {
+      "from": "0x000000000000000000000000000000000000dEaD",
+      "sellToken": "0xfFf9976782d46CC05630D1f6eBAb18b2324d6B14",
+      "buyToken": "0x0625aFB445C3B6B7B929342A04A22599fd5dBB59",
+      "receiver": "0x000000000000000000000000000000000000dEaD",
+      "validFor": 1800,
+      "appData": "{\"appCode\":\"cow-quote-preview\",\"metadata\":{\"orderClass\":{\"orderClass\":\"market\"},\"quote\":{\"slippageBips\":50},\"utm\":{\"utmCampaign\":\"developer-cohort\",\"utmContent\":\"\",\"utmMedium\":\"cow-sdk@10.0.0\",\"utmSource\":\"cowmunity\",\"utmTerm\":\"js\"}},\"version\":\"1.16.0\"}",
+      "appDataHash": "0x7a9be5fa1a4871d1ab868ce280c335ad3a818c187e2af8ad063c63152707c8f6",
+      "priceQuality": "verified",
+      "signingScheme": "eip712",
+      "kind": "sell",
+      "sellAmountBeforeFee": "10000000000000000"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "quote": {
+        "sellToken": "0xfff9976782d46cc05630d1f6ebab18b2324d6b14",
+        "buyToken": "0x0625afb445c3b6b7b929342a04a22599fd5dbb59",
+        "receiver": "0x000000000000000000000000000000000000dead",
+        "sellAmount": "9977199100000000",
+        "buyAmount": "376520651901544657",
+        "validTo": 1796298007,
+        "appData": "{\"appCode\":\"cow-quote-preview\",\"metadata\":{\"orderClass\":{\"orderClass\":\"market\"},\"quote\":{\"slippageBips\":50},\"utm\":{\"utmCampaign\":\"developer-cohort\",\"utmContent\":\"\",\"utmMedium\":\"cow-sdk@10.0.0\",\"utmSource\":\"cowmunity\",\"utmTerm\":\"js\"}},\"version\":\"1.16.0\"}",
+        "appDataHash": "0x7a9be5fa1a4871d1ab868ce280c335ad3a818c187e2af8ad063c63152707c8f6",
+        "feeAmount": "22800900000000",
+        "gasAmount": "456018",
+        "gasPrice": "50000000",
+        "sellTokenPrice": "1",
+        "kind": "sell",
+        "partiallyFillable": false,
+        "sellTokenBalance": "erc20",
+        "buyTokenBalance": "erc20",
+        "signingScheme": "eip712"
+      },
+      "from": "0x000000000000000000000000000000000000dead",
+      "expiration": "2026-12-03T11:12:07.686713427Z",
+      "id": 1806993,
+      "verified": true,
+      "protocolFeeBps": "0"
+    }
+  }
+}

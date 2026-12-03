@@ -1,0 +1,38 @@
+{
+  "argv": [
+    "--chain",
+    "mainnet",
+    "--sell",
+    "usdc",
+    "--buy",
+    "0x0000000000000000000000000000000000000001",
+    "--buy-decimals",
+    "18",
+    "--amount",
+    "10"
+  ],
+  "request": {
+    "url": "https://api.cow.fi/mainnet/api/v1/quote",
+    "method": "POST",
+    "body": {
+      "from": "0x000000000000000000000000000000000000dEaD",
+      "sellToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "buyToken": "0x0000000000000000000000000000000000000001",
+      "receiver": "0x000000000000000000000000000000000000dEaD",
+      "validFor": 1800,
+      "appData": "{\"appCode\":\"cow-quote-preview\",\"metadata\":{\"orderClass\":{\"orderClass\":\"market\"},\"quote\":{\"slippageBips\":50},\"utm\":{\"utmCampaign\":\"developer-cohort\",\"utmContent\":\"\",\"utmMedium\":\"cow-sdk@10.0.0\",\"utmSource\":\"cowmunity\",\"utmTerm\":\"js\"}},\"version\":\"1.16.0\"}",
+      "appDataHash": "0x7a9be5fa1a4871d1ab868ce280c335ad3a818c187e2af8ad063c63152707c8f6",
+      "priceQuality": "verified",
+      "signingScheme": "eip712",
+      "kind": "sell",
+      "sellAmountBeforeFee": "10000000"
+    }
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "errorType": "NoLiquidity",
+      "description": "no route found"
+    }
+  }
+}

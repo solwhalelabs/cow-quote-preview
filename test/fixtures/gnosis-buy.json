@@ -1,0 +1,60 @@
+{
+  "argv": [
+    "--chain",
+    "gnosis",
+    "--sell",
+    "usdc",
+    "--buy",
+    "wrapped",
+    "--amount",
+    "0.05",
+    "--kind",
+    "buy"
+  ],
+  "request": {
+    "url": "https://api.cow.fi/xdai/api/v1/quote",
+    "method": "POST",
+    "body": {
+      "from": "0x000000000000000000000000000000000000dEaD",
+      "sellToken": "0xDDAfbb505ad214D7b80b1f830fcCc89B60fb7A83",
+      "buyToken": "0xe91D153E0b41518A2Ce8Dd3D7944Fa863463a97d",
+      "receiver": "0x000000000000000000000000000000000000dEaD",
+      "validFor": 1800,
+      "appData": "{\"appCode\":\"cow-quote-preview\",\"metadata\":{\"orderClass\":{\"orderClass\":\"market\"},\"quote\":{\"slippageBips\":50},\"utm\":{\"utmCampaign\":\"developer-cohort\",\"utmContent\":\"\",\"utmMedium\":\"cow-sdk@10.0.0\",\"utmSource\":\"cowmunity\",\"utmTerm\":\"js\"}},\"version\":\"1.16.0\"}",
+      "appDataHash": "0x7a9be5fa1a4871d1ab868ce280c335ad3a818c187e2af8ad063c63152707c8f6",
+      "priceQuality": "verified",
+      "signingScheme": "eip712",
+      "kind": "buy",
+      "buyAmountAfterFee": "50000000000000000"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "quote": {
+        "sellToken": "0xddafbb505ad214d7b80b1f830fccc89b60fb7a83",
+        "buyToken": "0xe91d153e0b41518a2ce8dd3d7944fa863463a97d",
+        "receiver": "0x000000000000000000000000000000000000dead",
+        "sellAmount": "49998",
+        "buyAmount": "50000000000000000",
+        "validTo": 1796298001,
+        "appData": "{\"appCode\":\"cow-quote-preview\",\"metadata\":{\"orderClass\":{\"orderClass\":\"market\"},\"quote\":{\"slippageBips\":50},\"utm\":{\"utmCampaign\":\"developer-cohort\",\"utmContent\":\"\",\"utmMedium\":\"cow-sdk@10.0.0\",\"utmSource\":\"cowmunity\",\"utmTerm\":\"js\"}},\"version\":\"1.16.0\"}",
+        "appDataHash": "0x7a9be5fa1a4871d1ab868ce280c335ad3a818c187e2af8ad063c63152707c8f6",
+        "feeAmount": "5",
+        "gasAmount": "214936",
+        "gasPrice": "20706499",
+        "sellTokenPrice": "999313628807.881591796875",
+        "kind": "buy",
+        "partiallyFillable": false,
+        "sellTokenBalance": "erc20",
+        "buyTokenBalance": "erc20",
+        "signingScheme": "eip712"
+      },
+      "from": "0x000000000000000000000000000000000000dead",
+      "expiration": "2026-12-03T11:12:01.745414256Z",
+      "id": 284725953,
+      "verified": true,
+      "protocolFeeBps": "0"
+    }
+  }
+}
